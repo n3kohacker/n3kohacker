@@ -1,30 +1,19 @@
+### Hi, I'm Rafdy 👋
 
-<img align="right" width="200" src="https://kevalpatel2106.files.wordpress.com/2017/01/go_lang_mascot_by_kirael_art-d7kunhu.gif?w=375&h=375&crop=1">
+**DevOps/SRE Engineer at [Accenture](https://www.accenture.com)** — 4+ years keeping production systems fast, stable, and reliable.
 
-### Hi Rafdy's here <img align="top" alt="dnn" width="32px" src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif">
-a.k.a Selfishgene
+I run cloud migrations from on-premises to cloud, modernize API gateways and messaging platforms, and operate Kubernetes (EKS/OpenShift), Redis, Kong, and Grafana in production for large enterprise clients.
 
-<p><em>Business & Integration Arch Analyst at <a href="https://www.accenture.com">Accenture</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
-</em></p>
-<img width="150px" src="https://media.tenor.com/T8pE5uK3nKAAAAAi/aris-dancing-arisu-blue-archive.gif"> 
+**Certified:** AWS Solutions Architect – Associate · Red Hat OpenShift Developer II
 
-👇 Hit in your console or terminal to connect with me.
-```bash
-npx rafdy
-```
+**Background:** Computer Engineering (BINUS University) — started in embedded/IoT systems, which is why I'm comfortable working from firmware up through cloud infrastructure.
 
-I'm a enthusiast progammer from Indonesia who always hungry for new knowledge.
-I really love to build things in the terms of electrical and software design
+🔭 Currently focused on platform modernization and observability at Accenture
 
+🌱 Exploring Go/React for fullstack side projects, and dabbling in ML/data science in my spare time
 
-🔭 I’m currently working on IT service and consulting in indonesia
+📫 Best reached via [LinkedIn](https://www.linkedin.com/in/arafdy)
 
-🌱 Outside of work, I love to spend my time learn fullstack web development (Go, React, vue) to become a fullstack engineer. during my freetime i enjoy explore data science included machine learning and deep learning.
- 
- I also love to spend my spare time doing my hobbies: watching movies, read manga and conducting side-project
+---
 
-😄 You can learn more about me in my [Rafdy Portfolio](https://arafdy.github.io/rafdy).
-
-I'm best reached via [LinkedIn](https://www.linkedin.com/in/rafdy-amestira-097693122/) and I love to meet new friends! So, please feel free to reach me if you have any topics to be discussed or interesting projects collaboration.
-
-
+*Older embedded/IoT projects pinned below are from earlier in my career — feel free to poke around.*
