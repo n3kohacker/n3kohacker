@@ -1,19 +1,31 @@
-### Hi, I'm Rafdy 👋
+# Hey, I'm Rafdy 👋
 
-**DevOps/SRE Engineer at [Accenture](https://www.accenture.com)** — 4+ years keeping production systems fast, stable, and reliable.
+I'm a DevOps / SRE engineer, and I've spent the last 4+ years keeping production systems fast, stable, and reliable. Right now I'm at Accenture, mostly working on platform modernization and observability.
 
-I run cloud migrations from on-premises to cloud, modernize API gateways and messaging platforms, and operate Kubernetes (EKS/OpenShift), Redis, Kong, and Grafana in production for large enterprise clients.
+## What I'm up to
 
-**Certified:** AWS Solutions Architect – Associate · Red Hat OpenShift Developer II
+- Moving workloads from on-prem to the cloud
+- Modernizing API gateways and messaging platforms
+- Running Kubernetes (EKS and OpenShift) in production
+- Keeping an eye on everything with Grafana
 
-**Background:** Computer Engineering (BINUS University) — started in embedded/IoT systems, which is why I'm comfortable working from firmware up through cloud infrastructure.
+## Stuff I use
 
-🔭 Currently focused on platform modernization and observability at Accenture
+AWS · Kubernetes · OpenShift · Kong · Redis · Grafana
 
-🌱 Exploring Go/React for fullstack side projects, and dabbling in ML/data science in my spare time
+## A bit of background
 
-📫 Best reached via [LinkedIn](https://www.linkedin.com/in/arafdy)
+I studied Computer Engineering at BINUS University and started out in embedded and IoT, so I'm comfortable anywhere from firmware up to the cloud.
+
+## On the side
+
+- Building fullstack side projects with Go and React
+- Dabbling in ML and data science
+
+## Say hi
+
+Easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/arafdy).
 
 ---
 
-*Older embedded/IoT projects pinned below are from earlier in my career — feel free to poke around.*
+<sub>The embedded/IoT projects pinned below are from earlier in my career. Feel free to poke around.</sub>
