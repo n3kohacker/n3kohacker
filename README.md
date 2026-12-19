@@ -2,7 +2,7 @@
 
 I'm a DevOps / SRE engineer, and I've spent the last 4+ years keeping production systems fast, stable, and reliable. Right now I'm at Accenture, mostly working on platform modernization and observability.
 
-## What I'm up to
+## 🐾 What I'm up to
 
 <img align="right" src="assets/cat.svg" width="110" alt="orange cat swishing its tail">
 
@@ -11,23 +11,25 @@ I'm a DevOps / SRE engineer, and I've spent the last 4+ years keeping production
 - Running Kubernetes (EKS and OpenShift) in production
 - Keeping an eye on everything with Grafana
 
-## Stuff I use
+## 🧶 Stuff I use
 
 AWS · Kubernetes · OpenShift · Kong · Redis · Grafana
 
-## A bit of background
+## 🌱 A bit of background
 
 I studied Computer Engineering at BINUS University and started out in embedded and IoT, so I'm comfortable anywhere from firmware up to the cloud.
 
-## On the side
+## ✨ On the side
 
 - Building fullstack side projects with Go and React
 - Dabbling in ML and data science
 
-## Say hi
+## 💌 Say hi
 
-Easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/arafdy).
+<img src="assets/discord.svg" height="48" alt="Say hi on Discord!">
 
----
+I'm **n3kohacker** on Discord. Come say hi! (=^･ω･^=)
 
-<sub>The embedded/IoT projects pinned below are from earlier in my career. Feel free to poke around.</sub>
+<p align="center"><img src="assets/paws.svg" width="480" alt="paw prints walking across the page"></p>
+
+<p align="center"><sub>The embedded/IoT projects pinned below are from earlier in my career. Feel free to poke around ฅ^•ﻌ•^ฅ</sub></p>

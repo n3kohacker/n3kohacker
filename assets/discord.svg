@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="48" viewBox="0 0 240 48">
+  <style>
+    .head { transform-origin: 30px 28px; animation: tilt 2.4s ease-in-out infinite; }
+    .eye { transform-box: fill-box; transform-origin: center; animation: blink 4s infinite; }
+    .heart { animation: float 2.4s ease-out infinite; }
+    @keyframes tilt { 0%, 100% { transform: rotate(-10deg); } 50% { transform: rotate(10deg); } }
+    @keyframes blink { 0%, 90%, 100% { transform: scaleY(1); } 94% { transform: scaleY(0.1); } }
+    @keyframes float {
+      0% { transform: translateY(4px); opacity: 0; }
+      30% { opacity: 1; }
+      100% { transform: translateY(-8px); opacity: 0; }
+    }
+  </style>
+  <rect width="240" height="48" rx="24" fill="#5865F2"/>
+  <g class="head">
+    <polygon points="18,22 17,9 27,17" fill="#fff"/>
+    <polygon points="42,22 43,9 33,17" fill="#fff"/>
+    <circle cx="30" cy="27" r="13" fill="#fff"/>
+    <ellipse class="eye" cx="25" cy="26" rx="1.8" ry="2.6" fill="#5865F2"/>
+    <ellipse class="eye" cx="35" cy="26" rx="1.8" ry="2.6" fill="#5865F2"/>
+    <path d="M28.5 30 h3 l-1.5 1.6 z" fill="#ff7b8a"/>
+    <path d="M30 31.6 q-1.8 2.4 -3.6 1.2 M30 31.6 q1.8 2.4 3.6 1.2" fill="none" stroke="#5865F2" stroke-width="1.1" stroke-linecap="round"/>
+  </g>
+  <text x="54" y="30" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#fff">Say hi on Discord!</text>
+  <path class="heart" d="M220 22 c-4 -3 -7 -5 -7 -8 a3.6 3.6 0 0 1 7 -1 a3.6 3.6 0 0 1 7 1 c0 3 -3 5 -7 8 z" fill="#ff9eaa"/>
+</svg>

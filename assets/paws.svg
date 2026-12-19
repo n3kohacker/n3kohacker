@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="48" viewBox="0 0 600 48">
+  <style>
+    .paw { opacity: 0; animation: step 4.8s infinite; }
+    @keyframes step {
+      0% { opacity: 0; }
+      6% { opacity: 1; }
+      55% { opacity: 1; }
+      75% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+  </style>
+  <defs>
+    <g id="p" fill="#f4a259">
+      <ellipse cx="0" cy="4" rx="7" ry="6"/>
+      <circle cx="-8" cy="-5" r="3"/>
+      <circle cx="-3" cy="-10" r="3"/>
+      <circle cx="3" cy="-10" r="3"/>
+      <circle cx="8" cy="-5" r="3"/>
+    </g>
+  </defs>
+  <use class="paw" href="#p" transform="translate(40 30) rotate(90)" style="animation-delay:0.0s"/>
+  <use class="paw" href="#p" transform="translate(115 18) rotate(90)" style="animation-delay:0.4s"/>
+  <use class="paw" href="#p" transform="translate(190 30) rotate(90)" style="animation-delay:0.8s"/>
+  <use class="paw" href="#p" transform="translate(265 18) rotate(90)" style="animation-delay:1.2s"/>
+  <use class="paw" href="#p" transform="translate(340 30) rotate(90)" style="animation-delay:1.6s"/>
+  <use class="paw" href="#p" transform="translate(415 18) rotate(90)" style="animation-delay:2.0s"/>
+  <use class="paw" href="#p" transform="translate(490 30) rotate(90)" style="animation-delay:2.4s"/>
+  <use class="paw" href="#p" transform="translate(565 18) rotate(90)" style="animation-delay:2.8s"/>
+</svg>
