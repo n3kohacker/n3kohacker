@@ -26,9 +26,9 @@ I studied Computer Engineering at BINUS University and started out in embedded a
 
 ## 💌 Say hi
 
-<img src="assets/discord.svg" height="48" alt="Say hi on Discord!">
+<a href="https://discord.com/users/426360756167245835"><img src="assets/discord.svg" height="48" alt="Say hi on Discord!"></a>
 
-I'm **n3kohacker** on Discord. Come say hi! (=^･ω･^=)
+I'm [**n3kohacker**](https://discord.com/users/426360756167245835) on Discord. Come say hi! (=^･ω･^=)
 
 <p align="center"><img src="assets/paws.svg" width="480" alt="paw prints walking across the page"></p>
 
